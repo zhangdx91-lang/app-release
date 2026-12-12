@@ -1,24 +1,23 @@
 {
   "schemaVersion": 1,
-  "productVersion": "1.0.56",
-  "bundleVersion": "1.0.56+21",
+  "productVersion": "1.0.57",
+  "bundleVersion": "1.0.57+21",
   "minimumNativeBuild": 21,
   "dataSchemaVersion": 1,
-  "publishedAt": "2026-12-12T03:56:11.629Z",
+  "publishedAt": "2026-12-12T08:28:18.380Z",
   "releaseNotes": [
-    "备份文件统一固定命名「抽屉账本.csv」，每次备份覆盖旧文件，不再按日期累积",
-    "记账键盘快选分类从 6 个增加到 10 个",
-    "从流水页进记账页再返回时，滚动位置和已展开的月份分组保持原样"
+    "修复手机上返回流水页被重置回顶部、分组收起的问题",
+    "记账页算式移到金额正下方完整显示，不再被遮挡"
   ],
   "webBundle": {
-    "url": "https://github.com/zhangdx91-lang/app-release/releases/latest/download/money-app-web-1.0.56.zip",
-    "sha256": "0f2cc1c734c8d64782241531d4ac261524d4b5848a6ce790ce0675b1c192d75a",
-    "size": 2454703
+    "url": "https://github.com/zhangdx91-lang/app-release/releases/latest/download/money-app-web-1.0.57.zip",
+    "sha256": "f040ab97dfa3a8e31580442372ec2571bb1a529b397d7188f94abe553014ffb4",
+    "size": 2455813
   },
   "androidApk": {
-    "url": "https://github.com/zhangdx91-lang/app-release/releases/latest/download/money-app-1.0.56.apk",
-    "sha256": "5eb02723964e8697d606aaa3a3d19c145bbee73c4095eae37793492222e3772f",
-    "size": 16567874
+    "url": "https://github.com/zhangdx91-lang/app-release/releases/latest/download/money-app-1.0.57.apk",
+    "sha256": "a93671fbf7d9e161ec201b2ac38ec1beade0bf03d0edc7b4f9901e37d95b852e",
+    "size": 16569038
   },
-  "signature": "GXG3lDZoECFk8UQyXiVICUx8RWsL1CPsb1OiZ1DGTWN7qUeh7auK5JdxDi8HaWXdcH44FUFfkLRlYZoM1FwoCQ"
+  "signature": "ArXXIQH1d9h9Jx-91ELfRbQp6NxcqvLGTo05ISbDOeZAEgKaYG3Xy842dX5pnzKkTaPSobdWRXSIJ1vEcVKlDA"
 }
