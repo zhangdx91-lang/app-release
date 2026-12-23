@@ -1,23 +1,24 @@
 {
   "schemaVersion": 1,
-  "productVersion": "1.0.57",
-  "bundleVersion": "1.0.57+21",
+  "productVersion": "1.0.58",
+  "bundleVersion": "1.0.58+21",
   "minimumNativeBuild": 21,
   "dataSchemaVersion": 1,
-  "publishedAt": "2026-12-12T08:28:18.380Z",
+  "publishedAt": "2026-12-23T05:53:43.394Z",
   "releaseNotes": [
-    "修复手机上返回流水页被重置回顶部、分组收起的问题",
-    "记账页算式移到金额正下方完整显示，不再被遮挡"
+    "UI 设计系统落地：全局样式变量化",
+    "图表配色与页面同源",
+    "样式守卫接入构建门禁"
   ],
   "webBundle": {
-    "url": "https://github.com/zhangdx91-lang/app-release/releases/latest/download/money-app-web-1.0.57.zip",
-    "sha256": "f040ab97dfa3a8e31580442372ec2571bb1a529b397d7188f94abe553014ffb4",
-    "size": 2455813
+    "url": "https://github.com/zhangdx91-lang/app-release/releases/latest/download/money-app-web-1.0.58.zip",
+    "sha256": "4ce61f95054588ef217549039bc4058e4345366610658cc95800047e6e2a8c27",
+    "size": 2465118
   },
   "androidApk": {
-    "url": "https://github.com/zhangdx91-lang/app-release/releases/latest/download/money-app-1.0.57.apk",
-    "sha256": "a93671fbf7d9e161ec201b2ac38ec1beade0bf03d0edc7b4f9901e37d95b852e",
-    "size": 16569038
+    "url": "https://github.com/zhangdx91-lang/app-release/releases/latest/download/money-app-1.0.58.apk",
+    "sha256": "f8a92f616a67b76d423d441041ab731a2eaac68890544c082b612b086e2c6405",
+    "size": 16578310
   },
-  "signature": "ArXXIQH1d9h9Jx-91ELfRbQp6NxcqvLGTo05ISbDOeZAEgKaYG3Xy842dX5pnzKkTaPSobdWRXSIJ1vEcVKlDA"
+  "signature": "4NPsOAPfnzx3PAiqR5ngZY_FAU70TQ7zTNxKWxaAVS_b9MV1UOnxP5_4zVdFxZm7jFUXo6iKseSrZAOXG22oDw"
 }
